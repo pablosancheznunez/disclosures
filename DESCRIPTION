@@ -1,0 +1,29 @@
+Package: disclosures
+Title: Extract and Classify Disclosure Statements in Research Articles
+Version: 0.1.0
+Authors@R:
+    person("Pablo", "Sánchez-Núñez", email = "psancheznunez@outlook.com",
+           role = c("aut", "cre", "cph"), comment = c(ORCID = "0000-0001-7845-9506"))
+Description: Locates the disclosure statements that research articles
+    carry outside the main text (data availability, code availability,
+    funding, competing interests, use of artificial intelligence, author
+    contributions and ethics) in full texts read from plain text, 'HTML',
+    'JATS' 'XML', 'Word' or 'PDF' files. Classifies data availability
+    statements (repository, supplementary material, on request, restricted,
+    not available, not applicable), identifies the data and code
+    repositories cited and optionally checks that their links resolve,
+    detects funders, grant identifiers and declared absence of funding,
+    classifies competing interest statements and counts the Contributor
+    Roles Taxonomy ('CRediT') roles declared. Rules are explicit regular
+    expressions in English and Spanish, and every result carries the
+    sentence that supports it. One profile row per article makes corpora
+    ready for metascience analyses.
+License: MIT + file LICENSE
+Depends: R (>= 4.1.0)
+Imports: jsonlite, tools, utils
+Suggests: pdftools, testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Encoding: UTF-8
+Language: en-GB
+RoxygenNote: 7.3.1
+Roxygen: list(markdown = TRUE)

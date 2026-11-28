@@ -1,0 +1,37 @@
+A fictional article used to illustrate the disclosures package
+
+Abstract
+This invented example shows the statements that research articles usually carry after the main text.
+
+1. Introduction
+Open science policies ask authors to declare how their data, code and funding can be traced.
+
+2. Methods
+We analysed a simulated corpus. Random samples were drawn for validation.
+
+3. Results
+Most simulated articles carried at least one statement.
+
+4. Discussion
+Statements varied in detail.
+
+CRediT authorship contribution statement
+A. Author: Conceptualization, Methodology, Software, Writing - original draft. B. Author: Formal analysis, Validation, Writing - review & editing, Supervision.
+
+Declaration of competing interest
+The authors declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.
+
+Data availability
+The simulated data and analysis code are openly available in Zenodo at https://doi.org/10.5281/zenodo.0000000 and on GitHub (https://github.com/example/example-repo).
+
+Funding
+This work was supported by MCIN/AEI/10.13039/501100011033 under grant PID2021-000000OB-I00 and by the European Union NextGenerationEU/PRTR.
+
+Declaration of generative AI and AI-assisted technologies in the writing process
+During the preparation of this work the authors used a language model to improve readability. The authors reviewed and edited the content and take full responsibility for it.
+
+Ethics statement
+Not applicable: the study used simulated data only.
+
+References
+Author A (2020). An invented reference. Journal of Examples, 1, 1-10.
